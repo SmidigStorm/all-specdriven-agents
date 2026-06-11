@@ -1,0 +1,15 @@
+[submodule "nWave"]
+	path = nWave
+	url = https://github.com/nWave-ai/nWave.git
+[submodule "spec-kit"]
+	path = spec-kit
+	url = https://github.com/github/spec-kit.git
+[submodule "BMAD-METHOD"]
+	path = BMAD-METHOD
+	url = https://github.com/bmad-code-org/BMAD-METHOD.git
+[submodule "OpenSpec"]
+	path = OpenSpec
+	url = https://github.com/Fission-AI/OpenSpec.git
+[submodule "agent-os"]
+	path = agent-os
+	url = git@github.com:buildermethods/agent-os.git
